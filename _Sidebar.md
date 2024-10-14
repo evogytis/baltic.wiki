@@ -46,7 +46,11 @@
       * [`getParameter`](https://github.com/evogytis/baltic/wiki/Method-%60baltic.tree.getParameter%60)
   * [Class `leaf`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.leaf%60)
   * [Class `node`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.node%60)
+  * [Class `clade`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.node%60)
+  * [Class `reticulation`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.reticulation%60)
 
 ## Roadmap and TODOs
+* [BALTIC roadmap](https://github.com/evogytis/baltic/wiki/roadmap)
+* [TODO list](https://github.com/evogytis/baltic/wiki/todo)
 
-## Changelog
+[Changelog](https://github.com/evogytis/baltic/wiki/changelog)
