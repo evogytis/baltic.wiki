@@ -31,6 +31,6 @@ The `leaf` class contains two name variables: `numName` and `name`. `numName` co
 
 The `tree` class wraps `leaf` and `node` classes together by performing operations to build, manipulate, visualise and analyse the full tree data structure. The recommended way of interacting with the tree is via the `Objects` list, which is a flat list of all branches in the tree.
 
-BALTIC has two additional classes: `clade` and `reticulation`. Objects of the `clade` class are introduced when a subtree is collapsed and pose as tips for tree traversals.
+BALTIC has two additional classes: [`clade`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.clade%60) and [`reticulation`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.reticulation%60). Objects of the `clade` class are introduced when a subtree is collapsed and pose as tips for tree traversals. Objects of the `reticulation` class represent non-bifurcation events (e.g. reassortment or recombination) that cannot normally be represented by `tree` objects.
 
 Explore the wiki to learn more about installation, usage, and advanced features of BALTIC.
