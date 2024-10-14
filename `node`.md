@@ -88,5 +88,3 @@ for node in tree.Objects:
 - The `traits` dictionary can contain various annotations depending on the input tree format and additional data provided.
 
 For more information on how `node` objects are used in tree construction and manipulation, refer to the BALTIC documentation on tree building and traversal functions.
-
-Page written with the assistance of claude.ai 3.5 "Sonnet".
