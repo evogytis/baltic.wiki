@@ -1,6 +1,8 @@
 # BALTIC TODO list
 
 * Add roadmap page
+* Add installation guide
+* Write `baltic` conventions into homepage (e.g. `import baltic as bt` and `ll` for the tree). Also, why is `ll` the tree?
 * Make sure there aren't AI hallucinations for each content page:
   * I guess just ~~cross each one of these out~~ when they are checked by a human:
     * [Class `tree`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.tree%60)
