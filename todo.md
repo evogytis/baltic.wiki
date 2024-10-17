@@ -53,3 +53,7 @@
   * clade
   * reticulation
 * test rewritten `commonAncestor`
+* write tests for multiple possible input formats (e.g. geoBEARS output, BEAST2, BEAST1, etc)
+* optimise allTMRCAs function
+* hide some functions from the user (e.g. `add_node`, `fixHangingNodes`, etc)
+* double-check `uncollapseSubtree` correctly does what it says
