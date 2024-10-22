@@ -74,3 +74,4 @@ With the idea of how to extract information from massive phylogenies for interpr
 * tree + map with connecting lines
 * map with Bezier swoops
 * root-to-tip plots
+* skygrid/skyline plots
