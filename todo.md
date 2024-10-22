@@ -75,3 +75,4 @@ With the idea of how to extract information from massive phylogenies for interpr
 * map with Bezier swoops
 * root-to-tip plots
 * skygrid/skyline plots
+* gradient clade
