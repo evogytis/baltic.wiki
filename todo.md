@@ -68,7 +68,9 @@
 
 ### Submodule for data viz:
 With the idea of how to extract information from massive phylogenies for interpretation
-* Tree + alignment matrix
-* Mueller plots
-* Tree + map
-* Map with bezier swoops 
+* tree + trait matrix/heatmap
+* tree + SNP alignment (nothing fancy, takes tree file and fasta file and can plot states at either polymorphic sites or custom list of sites)
+* Muller plots
+* tree + map with connecting lines
+* map with Bezier swoops
+* root-to-tip plots
