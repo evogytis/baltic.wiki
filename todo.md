@@ -59,3 +59,4 @@
 * double-check `uncollapseSubtree` correctly does what it says
 * submodule to do fancy visualisations (publication ready, limited customisation)
 * submodule to do posterior trees analyses (user-defined function is used to extract parameters from a `.trees` file)
+* canonical example tree(s) (~8 taxa) used to show what each function does, trees should be time and substitution trees, have traits, have geographic information (discrete and continuous), a modified version of the same tree (for tanglegrams)
