@@ -65,3 +65,9 @@
   * with traits (including typical BEAST annotations, like HPDs)
   * geographic information (discrete and continuous)
   * a modified version of the same tree (for tanglegrams)
+
+### Submodule for data viz:
+* Tree + alignment matrix
+* Mueller plots
+* Tree + map
+* Map with bezier swoops 
