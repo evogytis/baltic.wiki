@@ -67,6 +67,7 @@
   * a modified version of the same tree (for tanglegrams)
 
 ### Submodule for data viz:
+With the idea of how to extract information from massive phylogenies for interpretation
 * Tree + alignment matrix
 * Mueller plots
 * Tree + map
