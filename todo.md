@@ -57,3 +57,5 @@
 * optimise allTMRCAs function
 * hide some functions from the user (e.g. `add_node`, `fixHangingNodes`, etc)
 * double-check `uncollapseSubtree` correctly does what it says
+* submodule to do fancy visualisations (publication ready, limited customisation)
+* submodule to do posterior trees analyses (user-defined function is used to extract parameters from a `.trees` file)
