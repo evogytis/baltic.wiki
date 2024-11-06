@@ -66,8 +66,10 @@
   * geographic information (discrete and continuous)
   * a modified version of the same tree (for tanglegrams)
 
-
+Random ideas:
 * consider renaming `drawTree`, since it has a confusing name?
+* include double plotting of tips (to give them backgrounds) as a single function call (innersize/color, outersize/color)
+
 
 ### Submodule for data viz:
 With the idea of how to extract information from massive phylogenies for interpretation
