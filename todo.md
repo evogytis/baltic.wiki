@@ -60,11 +60,14 @@
 * submodule to do fancy visualisations (publication ready, limited customisation)
 * submodule to do posterior trees analyses (user-defined function is used to extract parameters from a `.trees` file)
 * Canonical example tree(s) to show off each function:
-  * ~8 taxa
+  * ~8 taxa (Baltic tribes, simulated in piBuss)
   * both time and substitution space
   * with traits (including typical BEAST annotations, like HPDs)
   * geographic information (discrete and continuous)
   * a modified version of the same tree (for tanglegrams)
+
+
+* consider renaming `drawTree`, since it has a confusing name?
 
 ### Submodule for data viz:
 With the idea of how to extract information from massive phylogenies for interpretation
