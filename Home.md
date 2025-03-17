@@ -21,9 +21,9 @@ Whether you're a seasoned phylogeneticist or new to the field, BALTIC offers a u
 
 ## The classes of BALTIC
 There are 3 main classes in BALTIC:
-* [`node`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.node%60) = internal branches
-* [`leaf`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.leaf%60) = external branches
-* [`tree`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.tree%60) = the entirety of the tree
+* [`Tree`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.tree%60) = the entirety of the tree
+* [`Node`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.node%60) = internal branches
+* [`Leaf`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.leaf%60) = external branches
 
 The `node` and `leaf` classes are similar and share many parameters in common, such as branch length, height, position in absolute time, traits, parents, x and y coordinates and index of the character which defined them in the tree string. They differ in that the `node` class contains a list of its children objects for tree traversals, called `children` and a list of all tips that descend from it eventually, called `leaves`. The `node` class also contains parameters like `childHeight` and `numChildren` which are less important.
 
