@@ -6,7 +6,7 @@
 
 ## Documentation
 * Core `baltic` classes:
-  * [Class `tree`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.tree%60)
+  * [Class `Tree`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.tree%60)
     * Tree Construction and Manipulation methods
       * [`add_reticulation`](https://github.com/evogytis/baltic/wiki/Method-%60baltic.tree.add_reticulation%60)
       * [`add_node`](https://github.com/evogytis/baltic/wiki/Method-%60baltic.tree.add_node%60)
@@ -44,10 +44,10 @@
       * [`getInternal`](https://github.com/evogytis/baltic/wiki/Method-%60baltic.tree.getInternal%60)
       * [`getBranches`](https://github.com/evogytis/baltic/wiki/Method-%60baltic.tree.getBranches%60)
       * [`getParameter`](https://github.com/evogytis/baltic/wiki/Method-%60baltic.tree.getParameter%60)
-  * [Class `leaf`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.leaf%60)
-  * [Class `node`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.node%60)
-  * [Class `clade`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.node%60)
-  * [Class `reticulation`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.reticulation%60)
+  * [Class `Leaf`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.leaf%60)
+  * [Class `Node`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.node%60)
+  * [Class `Clade`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.node%60)
+  * [Class `Reticulation`](https://github.com/evogytis/baltic/wiki/Class-%60baltic.reticulation%60)
 
 ## Roadmap and TODOs
 * [BALTIC roadmap](https://github.com/evogytis/baltic/wiki/roadmap)
